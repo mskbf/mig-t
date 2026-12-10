@@ -103,13 +103,13 @@
 			"checks": [
 				{
 					"in": "url",
-					"check": "/.well-known/openid-federation",
+					"check": "\\s/.well-known/openid-federation",
 					"is present": "true"
 				},
 				{
 					"in": "head",
 					"check param": "Host",
-					"contains": "relying-party.org:8001"
+					"contains": "trust-anchor.org:8000"
 				}
 			]
 		},
