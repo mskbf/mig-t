@@ -9,7 +9,7 @@
       "test": {
         "name": "Does the ALL send an entity configuration Response containing the kty element in body.payload.jwks",
         "description": "In this test, the entity configuration Response is taken and the presence of kty in body.payload.jwks is verified",
-        "position": "header",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"
