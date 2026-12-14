@@ -103,7 +103,7 @@
 			"checks": [
 				{
 					"in": "url",
-					"check": "\\s/.well-known/openid-federation",
+					"check": "/.well-known/openid-federation",
 					"is present": "true"
 				},
 				{
