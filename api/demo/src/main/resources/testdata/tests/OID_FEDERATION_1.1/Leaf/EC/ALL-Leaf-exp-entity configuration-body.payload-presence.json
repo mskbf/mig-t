@@ -11,7 +11,6 @@
         "description": "In this test, the entity configuration Response is taken and the presence of exp in body.payload is verified",
         "position": "payload",
         "type": "passive",
-        "position": "payload",
         "sessions": [
           "session0"
         ],

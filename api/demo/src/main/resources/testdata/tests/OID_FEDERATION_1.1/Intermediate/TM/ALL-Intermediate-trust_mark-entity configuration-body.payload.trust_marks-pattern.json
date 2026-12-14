@@ -17,11 +17,18 @@
 				"operations": [
 					{
 						"message type": "Entity Configuration Response Intermediate",
-						"checks": [
+						"decode operations": [
 							{
-								"in": "body.payload",
-								"check": "$",
-								"json schema compliant": "{\"type\":\"object\", \"properties\":{\"trust_marks\":{\"type\":\"array\", \"items\":{\"type\":\"object\", \"properties\":{\"trust_mark\":{\"pattern\":\"^[A-Za-z0-9_-]{1,}\\.[A-Za-z0-9_-]{1,}\\.[A-Za-z0-9_-]{1,}$}}}}}}"
+								"from": "body",
+								"type": "jwt",
+								"decode regex": "[^\\r\\n]*",
+								"checks": [
+									{
+										"in": "payload",
+										"check": "$",
+										"json schema compliant": "{\"type\":\"object\", \"properties\":{\"trust_marks\":{\"type\":\"array\", \"items\":{\"type\":\"object\", \"properties\":{\"trust_mark\":{\"pattern\":\"^[A-Za-z0-9_-]{1,}\\.[A-Za-z0-9_-]{1,}\\.[A-Za-z0-9_-]{1,}$}}}}}}"
+									}
+								]
 							}
 						]
 					}

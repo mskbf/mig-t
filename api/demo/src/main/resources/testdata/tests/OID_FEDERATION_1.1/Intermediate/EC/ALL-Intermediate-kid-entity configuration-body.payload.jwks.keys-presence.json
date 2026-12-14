@@ -25,7 +25,7 @@
                 "checks": [
                   {
                     "in": "payload",
-                    "check": "$.jwks.keys.kid",
+                    "check": "$.jwks.keys[*].kid",
                     "is present": "true"
                   }
                 ]

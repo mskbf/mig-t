@@ -20,7 +20,7 @@
 						"checks": [
 							{
 								"in": "url",
-								"check param": "Status-Code",
+								"check param": "status",
 								"is present": true
 							}
 						]
