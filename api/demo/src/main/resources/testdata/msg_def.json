@@ -65,7 +65,7 @@
 		{
 			"name": "Entity Configuration Request Leaf",
 			"is request": true,
-			"response name": "Entity Configuration Response",
+			"response name": "Entity Configuration Response Leaf",
 			"checks": [
 				{
 					"in": "url",
@@ -82,7 +82,7 @@
 		{
 			"name": "Entity Configuration Request Intermediate",
 			"is request": true,
-			"response name": "Entity Configuration Response",
+			"response name": "Entity Configuration Response Intermediate",
 			"checks": [
 				{
 					"in": "url",
@@ -99,7 +99,7 @@
 		{
 			"name": "Entity Configuration Request Trust Anchor",
 			"is request": true,
-			"response name": "Entity Configuration Response",
+			"response name": "Entity Configuration Response Trust Anchor",
 			"checks": [
 				{
 					"in": "url",
