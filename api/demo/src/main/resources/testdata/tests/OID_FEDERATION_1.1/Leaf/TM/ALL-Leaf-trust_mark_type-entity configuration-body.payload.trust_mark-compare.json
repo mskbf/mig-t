@@ -9,7 +9,7 @@
       "test": {
         "name": "var0",
         "description": "var1",
-        "position": "body.payload",
+        "position": "payload",
         "type": "active",
         "sessions": [
           "session0"

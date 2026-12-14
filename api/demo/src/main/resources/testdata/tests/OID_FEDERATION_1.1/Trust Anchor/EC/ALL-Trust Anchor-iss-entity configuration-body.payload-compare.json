@@ -9,7 +9,7 @@
       "test": {
         "name": "Does the ALL send an entity configuration Response containing the entity configuration.body.payload.iss == entity configuration.body.payload.sub in body.payload",
         "description": "In this test, the entity configuration Response is taken and is verified that in body.payload entity configuration.body.payload.iss == entity configuration.body.payload.sub",
-        "position": "body.payload",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"
