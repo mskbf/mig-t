@@ -21,7 +21,7 @@
               {
                 "in": "head",
                 "url decode": false,
-                "is": "application/entity-statement+jwt",
+                "contains": "application/entity-statement+jwt",
                 "check param": "Content-Type"
               }
             ]
