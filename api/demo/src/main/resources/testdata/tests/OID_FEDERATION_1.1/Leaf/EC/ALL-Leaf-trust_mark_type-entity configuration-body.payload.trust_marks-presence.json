@@ -7,8 +7,8 @@
   "tests": [
     {
       "test": {
-        "name": "Does the Entity configuration contain the iss claim",
-        "description": "In this test, an issued Entity configuration must be taken, decrypted and the presence of the iss claim in it is checked",
+        "name": "Does the Entity configuration contain the trust_mark_type claim",
+        "description": "In this test, an issued Entity configuration must be taken, decrypted and the presence of the trust_mark_type claim in trust_marks is checked",
         "position": "payload",
         "type": "passive",
         "sessions": [
