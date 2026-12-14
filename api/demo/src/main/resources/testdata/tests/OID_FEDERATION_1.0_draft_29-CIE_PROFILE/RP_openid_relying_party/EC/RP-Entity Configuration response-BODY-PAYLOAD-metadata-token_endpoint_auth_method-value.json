@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct 'token_endpoint_auth_method' parameter",
         "description": "In this test the RP metadata are taken and the value of the 'token_endpoint_auth_method' parameter is 'one_of': 'private_key_jwt'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

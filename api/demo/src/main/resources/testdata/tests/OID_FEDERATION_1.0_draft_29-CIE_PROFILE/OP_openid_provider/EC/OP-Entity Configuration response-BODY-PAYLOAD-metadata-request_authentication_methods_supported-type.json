@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain a correct type of request_authentication_methods_supported claim",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the type of the request_authentication_methods_supported claim in the 'openid_provider' entity type is checked. It must be a JSON Object.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

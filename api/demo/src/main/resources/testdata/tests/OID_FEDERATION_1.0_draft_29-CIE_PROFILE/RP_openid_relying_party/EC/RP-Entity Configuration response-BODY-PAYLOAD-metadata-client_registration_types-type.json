@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct type client_registration_types parameter",
         "description": "In this test the RP metadata are taken and the client_registration_types parameter in the 'openid_provider' subclaim (metadata type) is checked to be a JSON Array of strings.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain the contacts claim",
         "description": "In this test the metadata in the Entity Configuration are taken and the presence of the contacts claim in the 'federation_entity' entity type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

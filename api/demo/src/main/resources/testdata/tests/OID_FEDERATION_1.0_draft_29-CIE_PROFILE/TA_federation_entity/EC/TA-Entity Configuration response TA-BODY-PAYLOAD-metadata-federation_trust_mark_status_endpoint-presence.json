@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the TA's metadata contain the federation_trust_mark_status_endpoint parameter",
         "description": "In this test the TA metadata are taken and the presence of the 'federation_trust_mark_status_endpoint' parameter inside the 'federation_entity' metadata type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

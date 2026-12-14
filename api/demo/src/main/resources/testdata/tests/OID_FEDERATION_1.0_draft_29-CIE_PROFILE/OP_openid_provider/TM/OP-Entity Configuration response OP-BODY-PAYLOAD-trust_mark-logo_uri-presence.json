@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the Trust Mark contain the logo_uri claim",
         "description": "In this test, an issued Trust Mark must be taken, decrypted and the presence of the logo_uri claim in it is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

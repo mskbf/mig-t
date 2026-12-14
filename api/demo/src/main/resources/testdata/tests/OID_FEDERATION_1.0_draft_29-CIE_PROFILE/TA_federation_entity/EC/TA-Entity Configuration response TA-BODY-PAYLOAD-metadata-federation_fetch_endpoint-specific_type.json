@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the TA metadata contain the correct federation_fetch_endpoint claim type",
         "description": "In this test the TA metadata in the TA Entity Configuration are taken and the presence of the federation_fetch_endpoint claim in the 'federation_entity' entity type is checked. It MUST be an HTTPS URL that ends with /trust_mark_status.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

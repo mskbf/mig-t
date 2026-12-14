@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the Entity expose the /.well-known/openid-federation endpoint",
         "description": "In order to check the presence and correctness of the /.well-known/openid-federation endpoint, an HTTP GET request to the entity's endpoint is done and its entity configuration is expected as response.",
+        "position": "header",
         "type": "passive",
         "sessions": [
           "session0"

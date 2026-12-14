@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain a correct logo_uri claim",
         "description": "In this test the metadata in the TA Entity Configuration are taken and the value of the logo_uri claim in the 'federation_entity' entity type is an HTTPS URL with an .svg file",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain at least federation_entity and openid_relying_party",
         "description": "In this test the RP metadata in the RP Entity Configuration are taken and the presence of the federation_entity and openid_relying_party is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

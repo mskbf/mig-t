@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct acr_values_supported claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the value of the 'acr_values_supported' in the 'openid_provider' subclaim (metadata type) parameter is checked to be [https://www.spid.gov.it/SpidL1, https://www.spid.gov.it/SpidL2, https://www.spid.gov.it/SpidL3]",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

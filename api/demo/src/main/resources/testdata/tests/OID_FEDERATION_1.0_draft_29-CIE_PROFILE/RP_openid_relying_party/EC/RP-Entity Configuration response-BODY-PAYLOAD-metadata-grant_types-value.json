@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct grant_types claim",
         "description": "In this test the RP metadata are taken and the value of the 'grant_types' parameter contains 'authorization_code' and 'refresh_token'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

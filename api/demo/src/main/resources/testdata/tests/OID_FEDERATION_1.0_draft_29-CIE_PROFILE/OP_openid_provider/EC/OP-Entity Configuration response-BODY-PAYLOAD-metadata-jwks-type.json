@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain the correct jwks claim type",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the presence of the jwks claim in the 'openid_provider' entity type is checked. It must be a JSON Object that contains keys, which is a JSON Array, which contains at least kty, which is a string",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

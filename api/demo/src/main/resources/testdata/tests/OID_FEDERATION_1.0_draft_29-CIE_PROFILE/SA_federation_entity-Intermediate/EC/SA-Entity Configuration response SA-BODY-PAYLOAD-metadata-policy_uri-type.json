@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain the correct policy_uri claim type",
         "description": "In this test the metadata in the Entity Configuration are taken and the presence of the policy_uri claim in the 'federation_entity' entity type is checked. It must be an URL.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the AA metadata contain the federation_trust_mark_status_endpoint claim",
         "description": "In this test the AA metadata in the AA Entity Configuration are taken and the presence of the federation_trust_mark_status_endpoint claim in the 'federation_entity' entity type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

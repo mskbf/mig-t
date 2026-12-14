@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the Trust Mark contain a correct sub claim",
         "description": "In this test, an issued Trust Mark must be taken, decrypted and the sub claim in it is checked. Its value has to be an URL",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

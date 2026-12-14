@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct type userinfo_encryption_alg_values_supported parameter",
         "description": "In this test the OP metadata are taken and the userinfo_encryption_alg_values_supported parameter in the 'openid_provider' subclaim (metadata type) is checked to be a JSON Array.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

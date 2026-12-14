@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct token_endpoint_auth_signing_alg_values_supported claim",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the value of the token_endpoint_auth_signing_alg_values_supported claim in the 'openid_provider' entity type is checked to be ['RS256', 'RS512', 'ES256', 'ES512', 'PS256', 'PS512'].",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

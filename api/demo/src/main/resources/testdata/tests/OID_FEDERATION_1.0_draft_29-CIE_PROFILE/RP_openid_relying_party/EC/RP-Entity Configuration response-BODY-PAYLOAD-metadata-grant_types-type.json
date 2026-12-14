@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct type grant_types claim",
         "description": "In this test the RP metadata are taken and the 'grant_types' parameter is a JSON array",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

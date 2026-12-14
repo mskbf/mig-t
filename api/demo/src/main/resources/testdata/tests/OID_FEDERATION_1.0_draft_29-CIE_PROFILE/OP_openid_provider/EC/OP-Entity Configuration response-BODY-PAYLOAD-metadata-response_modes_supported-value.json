@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct response_modes_supported claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the value of the 'response_modes_supported' parameter in the 'openid_provider' subclaim (metadata type) is checked to be [form_post, query]",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

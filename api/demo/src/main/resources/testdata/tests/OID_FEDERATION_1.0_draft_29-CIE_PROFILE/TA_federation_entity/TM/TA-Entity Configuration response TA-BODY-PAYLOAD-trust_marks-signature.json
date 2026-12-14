@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the entity configuration contain a correctly signed trust_marks",
         "description": "To accomplish this test, the Entity configuration is taken. The three parts of the JWT (header, payload and signature) composing the trust marks are base64url decoded. Finally, the signature is validated passing the public key (n, e of jwks parameter), the JWS Signature (received signature base64url decoded) and the JWS signing input (header and payload base64url encoded and concatenated with a dot dividing them) to a signature verifier.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct scopes_supported claim",
         "description": "In this test the OP metadata are taken and the value of the 'scopes_supported' parameter in the 'openid_provider' subclaim (metadata type) is [openid, offline_access, profile, email]",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

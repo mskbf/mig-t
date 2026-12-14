@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain the jwks claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the presence of the 'jwks' parameter in the 'openid_provider' subclaim (metadata type) is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

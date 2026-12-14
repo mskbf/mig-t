@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain the 'userinfo_signed_response_alg' parameter",
         "description": "In this test the RP metadata are taken and the presence of the 'userinfo_signed_response_alg' parameter is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

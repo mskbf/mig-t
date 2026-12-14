@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the ALL send an entity configuration Response containing the jwks element in body.payload",
         "description": "In this test, the entity configuration Response is taken and the presence of jwks in body.payload is verified",
+        "position": "payload",
         "type": "passive",
         "position": "payload",
         "sessions": [

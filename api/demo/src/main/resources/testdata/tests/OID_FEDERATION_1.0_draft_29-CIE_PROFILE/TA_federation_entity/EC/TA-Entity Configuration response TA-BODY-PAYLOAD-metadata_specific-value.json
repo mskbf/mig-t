@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the TA metadata contain at least federation_entity",
         "description": "In this test the TA metadata in the TA Entity Configuration are taken and the presence of the federation_entity is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain a correct 'redirect_uris' parameter type",
         "description": "In this test the RP metadata are taken and the type of the 'redirect_uris' parameter is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain the userinfo_endpoint parameter",
         "description": "In this test the OP metadata are taken and the presence of the 'userinfo_endpoint' parameter in the 'openid_provider' subclaim (metadata type) is checked. It must be present",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain in the 'response_types' the value 'code'",
         "description": "In this test the RP metadata are taken and the 'response_types' parameter in the 'openid_relying_party' contains the value 'code'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

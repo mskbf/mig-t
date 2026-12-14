@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct type of 'client_id' parameter",
         "description": "In this test the RP metadata are taken and the value of the 'client_id' parameter is an HTTPS URL",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

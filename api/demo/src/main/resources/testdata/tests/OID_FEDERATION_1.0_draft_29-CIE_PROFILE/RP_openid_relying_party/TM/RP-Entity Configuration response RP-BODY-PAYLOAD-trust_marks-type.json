@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the entity configuration contain a correct trust_marks parameter",
         "description": "To accomplish this test, the Entity configuration is taken, the payload is decoded (Base64 encoding) and the type of the trust_marks parameter is checked. It must be an array",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

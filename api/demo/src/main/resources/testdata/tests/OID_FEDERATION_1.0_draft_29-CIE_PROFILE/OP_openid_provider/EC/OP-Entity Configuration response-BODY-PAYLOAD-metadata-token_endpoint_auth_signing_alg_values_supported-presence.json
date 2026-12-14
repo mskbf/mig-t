@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain the token_endpoint_auth_signing_alg_values_supported claim",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the presence of the token_endpoint_auth_signing_alg_values_supported claim in the 'op' entity type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

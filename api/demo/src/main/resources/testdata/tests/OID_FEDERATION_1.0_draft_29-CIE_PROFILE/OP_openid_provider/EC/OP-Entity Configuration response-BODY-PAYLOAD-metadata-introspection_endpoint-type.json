@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct type introspection_endpoint parameter",
         "description": "In this test the OP metadata are taken and the introspection_endpoint parameter in the 'openid_provider' subclaim (metadata type) is checked to be an URL",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

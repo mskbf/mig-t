@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct code_challenge_methods_supported claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the value of the 'code_challenge_methods_supported' parameter in the 'openid_provider' subclaim (metadata type) is checked to be 'S256'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct response_types_supported claim",
         "description": "In this test the OP metadata are taken and the presence of the 'response_types_supported' parameter in the 'openid_provider' subclaim (metadata type) is checked. It must be present and must be set to 'code'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

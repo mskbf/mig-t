@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct type id_token_encrypted_response_enc parameter",
         "description": "In this test the RP metadata are taken and the id_token_encrypted_response_enc parameter in the 'openid_provider' subclaim (metadata type) is checked to be a JSON Array.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

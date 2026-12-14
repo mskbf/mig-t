@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct 'userinfo_encrypted_response_alg' parameter",
         "description": "In this test the RP metadata are taken and the value of the 'userinfo_encrypted_response_alg' parameter is ['RSA-OAEP', 'RSA-OAEP-256', 'ECDH-ES', 'ECDH-ES+A128KW', 'ECDH-ES+A256KW']",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

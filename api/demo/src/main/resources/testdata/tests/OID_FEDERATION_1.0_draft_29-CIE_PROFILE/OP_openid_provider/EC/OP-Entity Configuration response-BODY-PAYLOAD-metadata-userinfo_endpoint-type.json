@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct type userinfo_endpoint parameter",
         "description": "In this test the OP metadata are taken and the 'userinfo_endpoint' parameter in the 'openid_provider' subclaim (metadata type) is checked to be an HTTPS URL",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

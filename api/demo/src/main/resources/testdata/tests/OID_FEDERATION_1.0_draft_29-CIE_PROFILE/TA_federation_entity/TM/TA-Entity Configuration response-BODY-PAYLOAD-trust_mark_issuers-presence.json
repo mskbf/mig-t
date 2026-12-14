@@ -9,6 +9,7 @@
       "test": {
         "name": "Does TA's Entity configuration contain the trust_mark_issuers parameter",
         "description": "To accomplish this test, the Entity configuration of the TA is taken, the payload is decoded (Base64 encoding) and the presence of the trust_mark_issuers parameter is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

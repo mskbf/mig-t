@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the RP metadata contain correct 'client_registration_types' parameter",
         "description": "In this test the RP metadata are taken and the value of the 'client_registration_types' parameter is 'automatic'",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

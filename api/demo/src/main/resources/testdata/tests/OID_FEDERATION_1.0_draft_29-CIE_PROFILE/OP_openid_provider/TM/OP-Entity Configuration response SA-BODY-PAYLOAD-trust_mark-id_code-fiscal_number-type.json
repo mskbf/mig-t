@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the id_code claim of a Trust Mark issued for private organization contain the fiscal_number or vat_number claim",
         "description": "In this test, a Trust Mark issued for a private entity must be taken, decrypted and the presence of the fiscal_number or vat_number claim in the id_code is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

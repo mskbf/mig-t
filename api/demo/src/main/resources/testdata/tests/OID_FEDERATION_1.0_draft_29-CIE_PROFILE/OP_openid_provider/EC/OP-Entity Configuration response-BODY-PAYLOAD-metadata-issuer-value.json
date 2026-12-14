@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain a correct issuer parameter",
         "description": "In this test the OP metadata are taken and the presence of the 'issuer' parameter in the 'openid_provider' subclaim (metadata type) is checked to be the HTTPS URL of the OP",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

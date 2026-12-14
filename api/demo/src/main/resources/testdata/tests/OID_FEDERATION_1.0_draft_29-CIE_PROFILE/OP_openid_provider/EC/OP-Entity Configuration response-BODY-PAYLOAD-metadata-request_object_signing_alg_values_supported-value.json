@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct request_object_signing_alg_values_supported claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the value of the 'request_object_signing_alg_values_supported' parameter in the 'openid_provider' subclaim (metadata type) is checked to be ['RS256', 'RS512', 'ES256', 'ES512', 'PS256', 'PS512']",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

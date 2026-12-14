@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the AA metadata contain correct type resource claim",
         "description": "In this test the AA metadata in the AA Entity Configuration are taken and the value of the resource claim in the 'oauth_resource' entity type is an HTTPS URL",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

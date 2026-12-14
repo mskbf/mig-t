@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the ALL send an entity configuration Response containing the trust_mark element in body.payload.trust_marks",
         "description": "In this test, the entity configuration Response is taken and the presence of trust_mark in body.payload.trust_marks[] is verified",
+        "position": "payload",
         "type": "passive",
         "position": "payload",
         "sessions": [

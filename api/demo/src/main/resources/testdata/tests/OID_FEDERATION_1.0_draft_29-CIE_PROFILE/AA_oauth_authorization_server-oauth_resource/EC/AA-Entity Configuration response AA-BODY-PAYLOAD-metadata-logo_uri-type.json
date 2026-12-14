@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain correct type logo_uri claim",
         "description": "In this test the metadata in the TA Entity Configuration are taken and the value of the logo_uri claim in the 'federation_entity' entity type is a String.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

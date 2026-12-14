@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata parameter contain a JSON Object",
         "description": "To accomplish this test, the Entity configuration of the interested entity is taken, the payload is decoded (Base64 encoding) and the metadata parameter is analyzed. This must be a JSON object.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

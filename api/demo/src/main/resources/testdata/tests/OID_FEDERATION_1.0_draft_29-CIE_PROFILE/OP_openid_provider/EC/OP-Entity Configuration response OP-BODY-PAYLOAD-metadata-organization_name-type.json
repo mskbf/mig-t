@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain the correct organization_name claim type",
         "description": "In this test the metadata in the Entity Configuration are taken and the presence of the organization_name claim in the 'federation_entity' entity type is checked. It must be a String.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

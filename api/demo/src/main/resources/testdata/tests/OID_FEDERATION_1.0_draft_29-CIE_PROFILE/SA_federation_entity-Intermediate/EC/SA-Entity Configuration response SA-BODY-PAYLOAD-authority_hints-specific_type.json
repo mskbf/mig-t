@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP's entity configuration contain a correct authority_hints parameter",
         "description": "To accomplish this test, the Entity configuration of the OP is taken, the payload is decoded (Base64 encoding) and the authority_hints parameter is checked, it must be an array",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

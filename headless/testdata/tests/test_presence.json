@@ -9,8 +9,11 @@
       "test": {
         "name": "Entity configuration JWT alg is not none",
         "description": "Verifica che l'header del JWT della entity configuration non usi l'algoritmo 'none'",
+        "position": "payload",
         "type": "passive",
-        "sessions": ["s1"],
+        "sessions": [
+          "s1"
+        ],
         "operations": [
           {
             "message type": "Entity Configuration response RP",

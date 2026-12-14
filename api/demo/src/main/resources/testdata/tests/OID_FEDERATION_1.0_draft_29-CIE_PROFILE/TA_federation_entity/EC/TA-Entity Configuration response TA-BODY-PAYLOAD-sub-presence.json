@@ -9,6 +9,7 @@
       "test": {
         "name": "Does entity configuration contain the sub parameter",
         "description": "To accomplish this test, the Entity configuration of the interested entity is taken, the payload is decoded (Base64 encoding) and the presence of the sub parameter is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

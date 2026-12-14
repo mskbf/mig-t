@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the issued intermediary Trust Mark contain the sa_profile claim",
         "description": "A Trust Mark issued by a TA for an SA is taken, decrypted and the presence of the sa_profile claim is checked. It must be a String.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

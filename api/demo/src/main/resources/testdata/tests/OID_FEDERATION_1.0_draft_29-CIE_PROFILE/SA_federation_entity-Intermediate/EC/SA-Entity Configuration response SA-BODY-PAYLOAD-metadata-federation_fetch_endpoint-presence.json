@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the SA's metadata contain the federation_fetch_endpoint parameter",
         "description": "In this test the SA metadata are taken and the presence of the 'federation_fetch_endpoint' parameter inside the 'federation_entity' metadata type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

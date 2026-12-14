@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain an incorrect id_token_encryption_alg_values_supported claim in the openid_provider subclaim",
         "description": "In this test the OP metadata are taken and the value of the 'id_token_encryption_alg_values_supported' parameter in the 'openid_provider' subclaim (metadata type) is checked. It must not contain the value ['RSA_1_5']",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

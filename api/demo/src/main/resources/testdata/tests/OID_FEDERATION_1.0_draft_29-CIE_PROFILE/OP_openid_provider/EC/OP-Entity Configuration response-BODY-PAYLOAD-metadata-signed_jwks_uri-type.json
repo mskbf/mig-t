@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain a correct type of signed_jwks_uri claim",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the type of the signed_jwks_uri claim in the 'openid_provider' entity type is checked. It must be an HTTPS URL.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

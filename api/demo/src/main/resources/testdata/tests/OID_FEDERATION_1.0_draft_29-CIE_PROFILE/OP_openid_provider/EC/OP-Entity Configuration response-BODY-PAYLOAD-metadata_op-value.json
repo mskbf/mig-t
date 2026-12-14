@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain at least federation_entity and openid_provider",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the presence of the federation_entity and openid_provider is checked",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

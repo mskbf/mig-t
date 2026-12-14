@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain correct type scopes_supported parameter",
         "description": "In this test the OP metadata are taken and the scopes_supported parameter in the 'openid_provider' subclaim (metadata type) is checked to be a JSON Array.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

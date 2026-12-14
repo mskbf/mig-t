@@ -9,6 +9,7 @@
       "test": {
         "name": "Does TA's Entity configuration's trust_mark_issuers parameter contain a JSON Object of JSON Array",
         "description": "To accomplish this test, the Entity configuration of the TA is taken, the payload is decoded (Base64 encoding) and the trust_mark_issuers parameter must be a JSON Object of JSON Array.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

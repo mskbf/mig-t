@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the metadata contain the correct federation_resolve_endpoint claim type",
         "description": "In this test the metadata in the Entity Configuration are taken and the presence of the federation_resolve_endpoint claim in the 'federation_entity' entity type is checked. It MUST be an HTTPS URL that ends with /trust_mark_status.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"

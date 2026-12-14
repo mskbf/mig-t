@@ -9,6 +9,7 @@
       "test": {
         "name": "Does the OP metadata contain the claims_supported claim",
         "description": "In this test the OP metadata in the OP Entity Configuration are taken and the presence of the claims_supported claim in the 'openid_provider' entity type is checked.",
+        "position": "payload",
         "type": "passive",
         "sessions": [
           "session0"
