@@ -78,6 +78,14 @@ public class HttpCaptureOIFBrowser {
     )
     private String entityFederationType;
 
+    @Schema(
+        description = "Tipo di entita",
+        type = "string",
+        required = true,
+        defaultValue = "TA_federation_entity"
+    )
+    private String entityType;
+
 
 
     @Schema(
@@ -117,5 +125,9 @@ public class HttpCaptureOIFBrowser {
 
     public String getEntityFederationType() { return entityFederationType; }
     public void setEntityFederationType(String entityFederationType) { this.entityFederationType = entityFederationType; }
+
+    public String getEntityType() { return entityType; }
+    public void setEntityType(String entityType) { this.entityType = entityType; }
+
 
 }

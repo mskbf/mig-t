@@ -139,72 +139,101 @@ public class TestService {
             List<HTTPReqRes> capturedMessages = new ArrayList<>();
     
             capturedMessages.add(msg);            
-
-            String pathToTests = capture.getProtocol() + "/" + capture.getEntityFederationType() + "/" + capture.getType() ;
+            String pathToTests = "";
+            if (capture.getProtocol().equals("OID_FEDERATION_1.0_draft_29-CIE_PROFILE")){
+                if(capture.getEntityType().contains("openid_relying_party")){
+                    pathToTests = capture.getProtocol() + "/" +"RP_openid_relying_party" + "/" + capture.getType() ;
+                }else if (capture.getEntityType().contains("openid_provider")){
+                    pathToTests = capture.getProtocol() + "/" +"OP_openid_provider" + "/" + capture.getType() ;
+                }else if (capture.getEntityType().contains("oauth_authorization_server-oauth_resource")){
+                    pathToTests = capture.getProtocol() + "/" + "AA_oauth_authorization_server-oauth_resource" + "/" + capture.getType() ;
+                }else{
+                    if(capture.getEntityType().contains("federation_entity") && capture.getEntityFederationType().equals("Trust Anchor")){
+                        pathToTests = capture.getProtocol() + "/" + "TA_federation_entity" + "/" + capture.getType() ;
+                    }else{
+                        pathToTests = capture.getProtocol() + "/" + "SA_federation_entity-Intermediate" + "/" + capture.getType() ;
+                    }
+                }
+            }else{
+                pathToTests = capture.getProtocol() + "/" + capture.getEntityFederationType() + "/" + capture.getType() ;
+            }
+            
             List<Resource> testFiles = listTestFiles(modalita, pathToTests);
             
             for (Resource testFile : testFiles) {
+                try {
+                    String testSuiteJson = readResource(testFile);
 
-                String testSuiteJson = readResource(testFile);
+                    JSONObject root = new JSONObject(testSuiteJson);
 
-                JSONObject root = new JSONObject(testSuiteJson);
-
-                JSONArray testsArr = root.getJSONArray("tests");
-                
-                for (int i = 0; i < testsArr.length(); i++) {
-                    JSONObject testJson = testsArr.getJSONObject(i).getJSONObject("test");
-                    if ("active".equalsIgnoreCase(testJson.optString("type"))) {
-                        continue;   
-                    }
-                    try {
-                        String url = capture.getUrl();
-                        String target = "/.well-known"; 
-
-                        int index = url.indexOf(target);
-                        if (index != -1) {
-                            url = url.substring(0, index);
+                    JSONArray testsArr = root.getJSONArray("tests");
+                    
+                    for (int i = 0; i < testsArr.length(); i++) {
+                        JSONObject testJson = testsArr.getJSONObject(i).getJSONObject("test");
+                        if ("active".equalsIgnoreCase(testJson.optString("type"))) {
+                            continue;   
                         }
-                        String rawJsonString = testJson.toString();
-                        if (rawJsonString.contains("{Receiver}")) {
-                            rawJsonString = rawJsonString.replace("{Receiver}", url);
-                            testJson = new JSONObject(rawJsonString); 
-                        } else if (rawJsonString.contains("{entity_id}")) {
-                            rawJsonString = rawJsonString.replace("{entity_id}", url);
-                            testJson = new JSONObject(rawJsonString); 
-                        } else if (rawJsonString.contains("{subordinate_entity_id}")) {
-                            rawJsonString = rawJsonString.replace("{subordinate_entity_id}", url);
-                            testJson = new JSONObject(rawJsonString); 
-                        } else if (rawJsonString.contains("{now()}")) {
-                            rawJsonString = rawJsonString.replace("{now()}", String.valueOf(Instant.now().getEpochSecond()));
-                            testJson = new JSONObject(rawJsonString);
+                        try {
+                            String url = capture.getUrl();
+                            String target = "/.well-known"; 
+
+                            int index = url.indexOf(target);
+                            if (index != -1) {
+                                url = url.substring(0, index);
+                            }
+                            String rawJsonString = testJson.toString();
+                            if (rawJsonString.contains("{Receiver}")) {
+                                rawJsonString = rawJsonString.replace("{Receiver}", url);
+                                testJson = new JSONObject(rawJsonString); 
+                            } else if (rawJsonString.contains("{entity_id}")) {
+                                rawJsonString = rawJsonString.replace("{entity_id}", url);
+                                testJson = new JSONObject(rawJsonString); 
+                            } else if (rawJsonString.contains("{subordinate_entity_id}")) {
+                                rawJsonString = rawJsonString.replace("{subordinate_entity_id}", url);
+                                testJson = new JSONObject(rawJsonString); 
+                            } else if (rawJsonString.contains("{now()}")) {
+                                rawJsonString = rawJsonString.replace("{now()}", String.valueOf(Instant.now().getEpochSecond()));
+                                testJson = new JSONObject(rawJsonString);
+                            }
+                            
+                            String positionJWT = testJson.optString("position");
+                        // log.info(testJson.toString());
+                            Test test = new Test(testJson, messageTypes);
+                            //log.info("Eseguo test: {} | message types: {}", testJson.optString("name"),testJson.optJSONArray("operations"));
+                            boolean passed = test.execute(capturedMessages, messageTypes);
+
+                            List<String[]> rows = test.getRows();
+                            int totalMatched = rows.size();
+
+                            String note = totalMatched == 0 ? " (nessun messaggio abbinato)" : "";
+                            outcomes.add(new TestOutcome(
+                                    test.getName(),
+                                    test.getDescription(),
+                                    true,
+                                    "passive",
+                                    (passed ? "PASSED" : "FAILED") + note,
+                                    positionJWT
+                            ));
+
+                            totalCount++;
+                            if (passed) passedCount+=1;
+                        } catch (Throwable e) {
+                            log.error("Errore nel test '{}'",  testJson.optString("name"), e);
+                            outcomes.add(new TestOutcome( testJson.optString("name"), null, false, "passive",
+                                    "ERRORE: " + e.getMessage(), testJson.optString("position")));
+                            totalCount++;
                         }
-                        
-                        String positionJWT = testJson.optString("position");
-                       // log.info(testJson.toString());
-                        Test test = new Test(testJson, messageTypes);
-                        //log.info("Eseguo test: {} | message types: {}", testJson.optString("name"),testJson.optJSONArray("operations"));
-                        boolean passed = test.execute(capturedMessages, messageTypes);
-
-                        List<String[]> rows = test.getRows();
-                        int totalMatched = rows.size();
-
-                        String note = totalMatched == 0 ? " (nessun messaggio abbinato)" : "";
-                        outcomes.add(new TestOutcome(
-                                test.getName(),
-                                test.getDescription(),
-                                true,
-                                "passive",
-                                (passed ? "PASSED" : "FAILED") + note,
-                                positionJWT
-                        ));
-
-                        totalCount++;
-                        if (passed) passedCount+=1;
-                    } catch (Throwable e) {
-                        log.error("Errore nel test '{}'",  testJson.optString("name"), e);
-                        outcomes.add(new TestOutcome( testJson.optString("name"), null, false, "passive",
-                                "ERRORE: " + e.getMessage(), testJson.optString("position")));
                     }
+                } catch (Exception e) { 
+                    log.error("Errore nel file di test '{}'", testFile.getFilename(), e);
+                    outcomes.add(new TestOutcome(
+                            testFile.getFilename(),
+                            null,
+                            false,
+                            "passive",
+                            "ERRORE FILE: " + e.getMessage(),
+                            null
+                    ));
                 }
             }
 
