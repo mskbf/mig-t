@@ -22,7 +22,7 @@
                 "in": "head",
                 "url decode": false,
                 "contains": "application/entity-statement+jwt",
-                "check param": "Content-Type"
+                "check param": "content-type"
               }
             ]
           }
