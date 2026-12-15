@@ -82,7 +82,7 @@ public class HttpCaptureOIFBrowser {
         description = "Tipo di entita",
         type = "string",
         required = true,
-        defaultValue = "TA_federation_entity"
+        defaultValue = "federation_entity"
     )
     private String entityType;
 
