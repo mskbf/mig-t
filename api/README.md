@@ -1,6 +1,13 @@
 # API Spring Boot
 
-description
+## Quickstart con Docker
+
+docker compose -f docker-compose.yml pull
+docker compose -f docker-compose.yml up -d
+
+per fermare:
+docker compose -f docker-compose.yml down
+
 
 ## Quickstart
 
